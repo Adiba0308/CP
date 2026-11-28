@@ -29,51 +29,51 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **Toph** | [the-legacy-continues - The Legacy Continues](https://toph.co/p/the-legacy-continues) | Practice | C++ | 2026-09-22 | [Solution](Toph/Practice/The%20Legacy%20Continues) |
-| 2 | **Codeforces** | [552A - Vanya and Table](https://codeforces.com/problemset/problem/552/A) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/552A%20-%20Vanya%20and%20Table) |
-| 3 | **Toph** | [weigh-too-much - Weigh Too Much?](https://toph.co/p/weigh-too-much) | Practice | C++ | 2026-09-25 | [Solution](Toph/Practice/Weigh%20Too%20Much) |
-| 4 | **Codeforces** | [2271A - Robot Odd Moves](https://codeforces.com/problemset/problem/2271/A) | Div. 1 | C++ | 2026-10-10 | [Solution](Codeforces/Div.%201/2271A%20-%20Robot%20Odd%20Moves) |
-| 5 | **Codeforces** | [2275C - Unrequited Love](https://codeforces.com/problemset/problem/2275/C) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275C%20-%20Unrequited%20Love) |
-| 6 | **Codeforces** | [2275B - Did Not Go to Print](https://codeforces.com/problemset/problem/2275/B) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275B%20-%20Did%20Not%20Go%20to%20Print) |
-| 7 | **Codeforces** | [2275A - In Search of Convenience](https://codeforces.com/problemset/problem/2275/A) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275A%20-%20In%20Search%20of%20Convenience) |
-| 8 | **Codeforces** | [1108B - Divisors of Two Integers](https://codeforces.com/problemset/problem/1108/B) | Div. 3 | C++ | 2026-09-29 | [Solution](Codeforces/Div.%203/1108B%20-%20Divisors%20of%20Two%20Integers) |
-| 9 | **AtCoder** | [abc051_b - B - Sum of Three Integers](https://atcoder.jp/contests/abc051/tasks/abc051_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20Sum%20of%20Three%20Integers) |
-| 10 | **AtCoder** | [abc214_b - B - How many](https://atcoder.jp/contests/abc214/tasks/abc214_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20How%20many) |
-| 11 | **CSES** | [CSES-1618 - Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1618%20-%20Trailing%20Zeros) |
-| 12 | **CSES** | [CSES-1617 - Bit Strings](https://cses.fi/problemset/task/1617) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1617%20-%20Bit%20Strings) |
-| 13 | **CSES** | [CSES-1754 - Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1754%20-%20Coin%20Piles) |
-| 14 | **CSES** | [CSES-1755 - Palindrome Reorder](https://cses.fi/problemset/task/1755) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1755%20-%20Palindrome%20Reorder) |
-| 15 | **CSES** | [CSES-1092 - Two Sets](https://cses.fi/problemset/task/1092) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1092%20-%20Two%20Sets) |
-| 16 | **CSES** | [CSES-2205 - Gray Code](https://cses.fi/problemset/task/2205) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/2205%20-%20Gray%20Code) |
-| 17 | **AtCoder** | [B - How many](https://atcoder.jp) | Beginner | C++ | 2026-12-03 | [Solution](AtCoder/Beginner/B%20-%20How%20many/B%20-%20How%20many.cpp) |
-| 18 | **CSES** | [CSES-1621 - Distinct Numbers](https://cses.fi/problemset/task/1621) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1621%20-%20Distinct%20Numbers) |
-| 19 | **CSES** | [CSES-1072 - Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1072%20-%20Two%20Knights) |
-| 20 | **CSES** | [CSES-1084 - Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1084%20-%20Apartments) |
-| 21 | **CSES** | [CSES-1090 - Ferris Wheel](https://cses.fi/problemset/task/1090) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1090%20-%20Ferris%20Wheel) |
-| 22 | **CSES** | [CSES-1070 - Permutations](https://cses.fi/problemset/task/1070) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1070%20-%20Permutations) |
-| 23 | **CSES** | [CSES-1091 - Concert Tickets](https://cses.fi/problemset/task/1091) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1091%20-%20Concert%20Tickets) |
-| 24 | **CSES** | [CSES-1619 - Restaurant Customers](https://cses.fi/problemset/task/1619) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1619%20-%20Restaurant%20Customers) |
-| 25 | **CSES** | [CSES-1094 - Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1094%20-%20Increasing%20Array) |
-| 26 | **CSES** | [CSES-1629 - Movie Festival](https://cses.fi/problemset/task/1629) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1629%20-%20Movie%20Festival) |
-| 27 | **CSES** | [CSES-1640 - Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1640%20-%20Sum%20of%20Two%20Values) |
-| 28 | **CSES** | [CSES-1069 - Repetitions](https://cses.fi/problemset/task/1069) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1069%20-%20Repetitions) |
-| 29 | **CSES** | [CSES-1643 - Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1643%20-%20Maximum%20Subarray%20Sum) |
-| 30 | **CSES** | [CSES-1074 - Stick Lengths](https://cses.fi/problemset/task/1074) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1074%20-%20Stick%20Lengths) |
-| 31 | **CSES** | [CSES-1141 - Playlist](https://cses.fi/problemset/task/1141) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1141%20-%20Playlist) |
-| 32 | **CSES** | [CSES-1073 - Towers](https://cses.fi/problemset/task/1073) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1073%20-%20Towers) |
-| 33 | **CSES** | [CSES-1645 - Nearest Smaller Values](https://cses.fi/problemset/task/1645) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1645%20-%20Nearest%20Smaller%20Values) |
-| 34 | **CSES** | [CSES-1163 - Traffic Lights](https://cses.fi/problemset/task/1163) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1163%20-%20Traffic%20Lights) |
-| 35 | **CSES** | [CSES-1668 - Building Teams](https://cses.fi/problemset/task/1668) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1668%20-%20Building%20Teams) |
-| 36 | **CSES** | [CSES-1620 - Factory Machines](https://cses.fi/problemset/task/1620) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1620%20-%20Factory%20Machines) |
-| 37 | **CSES** | [CSES-1630 - Tasks and Deadlines](https://cses.fi/problemset/task/1630) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1630%20-%20Tasks%20and%20Deadlines) |
-| 38 | **CSES** | [CSES-1660 - Subarray Sums I](https://cses.fi/problemset/task/1660) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1660%20-%20Subarray%20Sums%20I) |
-| 39 | **Toph** | [pabak-and-emon-s-mex-challenge - Pabak and Emon's MEX Challenge](https://toph.co/p/pabak-and-emon-s-mex-challenge) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Pabak%20and%20Emon's%20MEX%20Challenge) |
-| 40 | **CSES** | [CSES-1661 - Subarray Sums II](https://cses.fi/problemset/task/1661) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1661%20-%20Subarray%20Sums%20II) |
-| 41 | **Toph** | [another-easy-problem - Another Easy Problem](https://toph.co/p/another-easy-problem) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Another%20Easy%20Problem) |
-| 42 | **CSES** | [CSES-1666 - Building Roads](https://cses.fi/problemset/task/1666) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1666%20-%20Building%20Roads) |
-| 43 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
-| 44 | **CSES** | [CSES-1667 - Message Route](https://cses.fi/problemset/task/1667) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1667%20-%20Message%20Route) |
-| 45 | **Codeforces** | [1474B - Different Divisors](https://codeforces.com/problemset/problem/1474/B) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/1474B%20-%20Different%20Divisors) |
+| 1 | **Codeforces** | [1474B - Different Divisors](https://codeforces.com/problemset/problem/1474/B) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/1474B%20-%20Different%20Divisors) |
+| 2 | **Toph** | [the-legacy-continues - The Legacy Continues](https://toph.co/p/the-legacy-continues) | Practice | C++ | 2026-09-22 | [Solution](Toph/Practice/The%20Legacy%20Continues) |
+| 3 | **Codeforces** | [552A - Vanya and Table](https://codeforces.com/problemset/problem/552/A) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/552A%20-%20Vanya%20and%20Table) |
+| 4 | **Toph** | [weigh-too-much - Weigh Too Much?](https://toph.co/p/weigh-too-much) | Practice | C++ | 2026-09-25 | [Solution](Toph/Practice/Weigh%20Too%20Much) |
+| 5 | **Codeforces** | [2271A - Robot Odd Moves](https://codeforces.com/problemset/problem/2271/A) | Div. 1 | C++ | 2026-10-10 | [Solution](Codeforces/Div.%201/2271A%20-%20Robot%20Odd%20Moves) |
+| 6 | **Codeforces** | [2275C - Unrequited Love](https://codeforces.com/problemset/problem/2275/C) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275C%20-%20Unrequited%20Love) |
+| 7 | **Codeforces** | [2275B - Did Not Go to Print](https://codeforces.com/problemset/problem/2275/B) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275B%20-%20Did%20Not%20Go%20to%20Print) |
+| 8 | **Codeforces** | [2275A - In Search of Convenience](https://codeforces.com/problemset/problem/2275/A) | Div. 3 | C++ | 2026-10-07 | [Solution](Codeforces/Div.%203/2275A%20-%20In%20Search%20of%20Convenience) |
+| 9 | **Codeforces** | [1108B - Divisors of Two Integers](https://codeforces.com/problemset/problem/1108/B) | Div. 3 | C++ | 2026-09-29 | [Solution](Codeforces/Div.%203/1108B%20-%20Divisors%20of%20Two%20Integers) |
+| 10 | **AtCoder** | [abc051_b - B - Sum of Three Integers](https://atcoder.jp/contests/abc051/tasks/abc051_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20Sum%20of%20Three%20Integers) |
+| 11 | **AtCoder** | [abc214_b - B - How many](https://atcoder.jp/contests/abc214/tasks/abc214_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20How%20many) |
+| 12 | **CSES** | [CSES-1618 - Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1618%20-%20Trailing%20Zeros) |
+| 13 | **CSES** | [CSES-1617 - Bit Strings](https://cses.fi/problemset/task/1617) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1617%20-%20Bit%20Strings) |
+| 14 | **CSES** | [CSES-1754 - Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1754%20-%20Coin%20Piles) |
+| 15 | **CSES** | [CSES-1755 - Palindrome Reorder](https://cses.fi/problemset/task/1755) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1755%20-%20Palindrome%20Reorder) |
+| 16 | **CSES** | [CSES-1092 - Two Sets](https://cses.fi/problemset/task/1092) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1092%20-%20Two%20Sets) |
+| 17 | **CSES** | [CSES-2205 - Gray Code](https://cses.fi/problemset/task/2205) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/2205%20-%20Gray%20Code) |
+| 18 | **AtCoder** | [B - How many](https://atcoder.jp) | Beginner | C++ | 2026-12-03 | [Solution](AtCoder/Beginner/B%20-%20How%20many/B%20-%20How%20many.cpp) |
+| 19 | **CSES** | [CSES-1621 - Distinct Numbers](https://cses.fi/problemset/task/1621) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1621%20-%20Distinct%20Numbers) |
+| 20 | **CSES** | [CSES-1072 - Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1072%20-%20Two%20Knights) |
+| 21 | **CSES** | [CSES-1084 - Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1084%20-%20Apartments) |
+| 22 | **CSES** | [CSES-1090 - Ferris Wheel](https://cses.fi/problemset/task/1090) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1090%20-%20Ferris%20Wheel) |
+| 23 | **CSES** | [CSES-1070 - Permutations](https://cses.fi/problemset/task/1070) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1070%20-%20Permutations) |
+| 24 | **CSES** | [CSES-1091 - Concert Tickets](https://cses.fi/problemset/task/1091) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1091%20-%20Concert%20Tickets) |
+| 25 | **CSES** | [CSES-1619 - Restaurant Customers](https://cses.fi/problemset/task/1619) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1619%20-%20Restaurant%20Customers) |
+| 26 | **CSES** | [CSES-1094 - Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1094%20-%20Increasing%20Array) |
+| 27 | **CSES** | [CSES-1629 - Movie Festival](https://cses.fi/problemset/task/1629) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1629%20-%20Movie%20Festival) |
+| 28 | **CSES** | [CSES-1640 - Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1640%20-%20Sum%20of%20Two%20Values) |
+| 29 | **CSES** | [CSES-1069 - Repetitions](https://cses.fi/problemset/task/1069) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1069%20-%20Repetitions) |
+| 30 | **CSES** | [CSES-1643 - Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1643%20-%20Maximum%20Subarray%20Sum) |
+| 31 | **CSES** | [CSES-1074 - Stick Lengths](https://cses.fi/problemset/task/1074) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1074%20-%20Stick%20Lengths) |
+| 32 | **CSES** | [CSES-1141 - Playlist](https://cses.fi/problemset/task/1141) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1141%20-%20Playlist) |
+| 33 | **CSES** | [CSES-1073 - Towers](https://cses.fi/problemset/task/1073) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1073%20-%20Towers) |
+| 34 | **CSES** | [CSES-1645 - Nearest Smaller Values](https://cses.fi/problemset/task/1645) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1645%20-%20Nearest%20Smaller%20Values) |
+| 35 | **CSES** | [CSES-1163 - Traffic Lights](https://cses.fi/problemset/task/1163) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1163%20-%20Traffic%20Lights) |
+| 36 | **CSES** | [CSES-1668 - Building Teams](https://cses.fi/problemset/task/1668) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1668%20-%20Building%20Teams) |
+| 37 | **CSES** | [CSES-1620 - Factory Machines](https://cses.fi/problemset/task/1620) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1620%20-%20Factory%20Machines) |
+| 38 | **CSES** | [CSES-1630 - Tasks and Deadlines](https://cses.fi/problemset/task/1630) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1630%20-%20Tasks%20and%20Deadlines) |
+| 39 | **CSES** | [CSES-1660 - Subarray Sums I](https://cses.fi/problemset/task/1660) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1660%20-%20Subarray%20Sums%20I) |
+| 40 | **Toph** | [pabak-and-emon-s-mex-challenge - Pabak and Emon's MEX Challenge](https://toph.co/p/pabak-and-emon-s-mex-challenge) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Pabak%20and%20Emon's%20MEX%20Challenge) |
+| 41 | **CSES** | [CSES-1661 - Subarray Sums II](https://cses.fi/problemset/task/1661) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1661%20-%20Subarray%20Sums%20II) |
+| 42 | **Toph** | [another-easy-problem - Another Easy Problem](https://toph.co/p/another-easy-problem) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Another%20Easy%20Problem) |
+| 43 | **CSES** | [CSES-1666 - Building Roads](https://cses.fi/problemset/task/1666) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1666%20-%20Building%20Roads) |
+| 44 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
+| 45 | **CSES** | [CSES-1667 - Message Route](https://cses.fi/problemset/task/1667) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1667%20-%20Message%20Route) |
 | 46 | **Toph** | [yet-another-simple-problem - Yet Another Simple Problem](https://toph.co/p/yet-another-simple-problem) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Yet%20Another%20Simple%20Problem) |
 | 47 | **CSES** | [CSES-1669 - Round Trip](https://cses.fi/problemset/task/1669) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1669%20-%20Round%20Trip) |
 | 48 | **Codeforces** | [2292A - Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | Div. 3 | C++ | 2026-11-29 | [Solution](Codeforces/Div.%203/2292A%20-%20Picnic%20for%20Two) |
