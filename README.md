@@ -29,30 +29,30 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **AtCoder** | [abc214_b - B - How many](https://atcoder.jp/contests/abc214/tasks/abc214_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20How%20many) |
-| 2 | **CSES** | [CSES-1618 - Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1618%20-%20Trailing%20Zeros) |
-| 3 | **CSES** | [CSES-1617 - Bit Strings](https://cses.fi/problemset/task/1617) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1617%20-%20Bit%20Strings) |
-| 4 | **CSES** | [CSES-1754 - Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1754%20-%20Coin%20Piles) |
-| 5 | **CSES** | [CSES-1755 - Palindrome Reorder](https://cses.fi/problemset/task/1755) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1755%20-%20Palindrome%20Reorder) |
-| 6 | **CSES** | [CSES-1092 - Two Sets](https://cses.fi/problemset/task/1092) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1092%20-%20Two%20Sets) |
-| 7 | **CSES** | [CSES-2205 - Gray Code](https://cses.fi/problemset/task/2205) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/2205%20-%20Gray%20Code) |
-| 8 | **AtCoder** | [B - How many](https://atcoder.jp) | Beginner | C++ | 2026-12-03 | [Solution](AtCoder/Beginner/B%20-%20How%20many/B%20-%20How%20many.cpp) |
-| 9 | **CSES** | [CSES-1621 - Distinct Numbers](https://cses.fi/problemset/task/1621) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1621%20-%20Distinct%20Numbers) |
-| 10 | **CSES** | [CSES-1072 - Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1072%20-%20Two%20Knights) |
-| 11 | **CSES** | [CSES-1084 - Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1084%20-%20Apartments) |
-| 12 | **CSES** | [CSES-1090 - Ferris Wheel](https://cses.fi/problemset/task/1090) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1090%20-%20Ferris%20Wheel) |
-| 13 | **CSES** | [CSES-1070 - Permutations](https://cses.fi/problemset/task/1070) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1070%20-%20Permutations) |
-| 14 | **CSES** | [CSES-1091 - Concert Tickets](https://cses.fi/problemset/task/1091) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1091%20-%20Concert%20Tickets) |
-| 15 | **CSES** | [CSES-1619 - Restaurant Customers](https://cses.fi/problemset/task/1619) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1619%20-%20Restaurant%20Customers) |
-| 16 | **CSES** | [CSES-1094 - Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1094%20-%20Increasing%20Array) |
-| 17 | **CSES** | [CSES-1629 - Movie Festival](https://cses.fi/problemset/task/1629) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1629%20-%20Movie%20Festival) |
-| 18 | **CSES** | [CSES-1640 - Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1640%20-%20Sum%20of%20Two%20Values) |
-| 19 | **CSES** | [CSES-1069 - Repetitions](https://cses.fi/problemset/task/1069) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1069%20-%20Repetitions) |
-| 20 | **CSES** | [CSES-1643 - Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1643%20-%20Maximum%20Subarray%20Sum) |
-| 21 | **CSES** | [CSES-1074 - Stick Lengths](https://cses.fi/problemset/task/1074) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1074%20-%20Stick%20Lengths) |
-| 22 | **CSES** | [CSES-1141 - Playlist](https://cses.fi/problemset/task/1141) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1141%20-%20Playlist) |
-| 23 | **CSES** | [CSES-1073 - Towers](https://cses.fi/problemset/task/1073) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1073%20-%20Towers) |
-| 24 | **AtCoder** | [abc051_b - B - Sum of Three Integers](https://atcoder.jp/contests/abc051/tasks/abc051_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20Sum%20of%20Three%20Integers) |
+| 1 | **AtCoder** | [abc051_b - B - Sum of Three Integers](https://atcoder.jp/contests/abc051/tasks/abc051_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20Sum%20of%20Three%20Integers) |
+| 2 | **AtCoder** | [abc214_b - B - How many](https://atcoder.jp/contests/abc214/tasks/abc214_b) | Practice | C++ | 2026-06-02 | [Solution](AtCoder/Beginner/B%20-%20How%20many) |
+| 3 | **CSES** | [CSES-1618 - Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1618%20-%20Trailing%20Zeros) |
+| 4 | **CSES** | [CSES-1617 - Bit Strings](https://cses.fi/problemset/task/1617) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1617%20-%20Bit%20Strings) |
+| 5 | **CSES** | [CSES-1754 - Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1754%20-%20Coin%20Piles) |
+| 6 | **CSES** | [CSES-1755 - Palindrome Reorder](https://cses.fi/problemset/task/1755) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1755%20-%20Palindrome%20Reorder) |
+| 7 | **CSES** | [CSES-1092 - Two Sets](https://cses.fi/problemset/task/1092) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1092%20-%20Two%20Sets) |
+| 8 | **CSES** | [CSES-2205 - Gray Code](https://cses.fi/problemset/task/2205) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/2205%20-%20Gray%20Code) |
+| 9 | **AtCoder** | [B - How many](https://atcoder.jp) | Beginner | C++ | 2026-12-03 | [Solution](AtCoder/Beginner/B%20-%20How%20many/B%20-%20How%20many.cpp) |
+| 10 | **CSES** | [CSES-1621 - Distinct Numbers](https://cses.fi/problemset/task/1621) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1621%20-%20Distinct%20Numbers) |
+| 11 | **CSES** | [CSES-1072 - Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1072%20-%20Two%20Knights) |
+| 12 | **CSES** | [CSES-1084 - Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1084%20-%20Apartments) |
+| 13 | **CSES** | [CSES-1090 - Ferris Wheel](https://cses.fi/problemset/task/1090) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1090%20-%20Ferris%20Wheel) |
+| 14 | **CSES** | [CSES-1070 - Permutations](https://cses.fi/problemset/task/1070) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1070%20-%20Permutations) |
+| 15 | **CSES** | [CSES-1091 - Concert Tickets](https://cses.fi/problemset/task/1091) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1091%20-%20Concert%20Tickets) |
+| 16 | **CSES** | [CSES-1619 - Restaurant Customers](https://cses.fi/problemset/task/1619) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1619%20-%20Restaurant%20Customers) |
+| 17 | **CSES** | [CSES-1094 - Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1094%20-%20Increasing%20Array) |
+| 18 | **CSES** | [CSES-1629 - Movie Festival](https://cses.fi/problemset/task/1629) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1629%20-%20Movie%20Festival) |
+| 19 | **CSES** | [CSES-1640 - Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1640%20-%20Sum%20of%20Two%20Values) |
+| 20 | **CSES** | [CSES-1069 - Repetitions](https://cses.fi/problemset/task/1069) | Introductory Problems | C++ | 2026-12-03 | [Solution](CSES/1069%20-%20Repetitions) |
+| 21 | **CSES** | [CSES-1643 - Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1643%20-%20Maximum%20Subarray%20Sum) |
+| 22 | **CSES** | [CSES-1074 - Stick Lengths](https://cses.fi/problemset/task/1074) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1074%20-%20Stick%20Lengths) |
+| 23 | **CSES** | [CSES-1141 - Playlist](https://cses.fi/problemset/task/1141) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1141%20-%20Playlist) |
+| 24 | **CSES** | [CSES-1073 - Towers](https://cses.fi/problemset/task/1073) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1073%20-%20Towers) |
 | 25 | **CSES** | [CSES-1645 - Nearest Smaller Values](https://cses.fi/problemset/task/1645) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1645%20-%20Nearest%20Smaller%20Values) |
 | 26 | **CSES** | [CSES-1163 - Traffic Lights](https://cses.fi/problemset/task/1163) | Sorting and Searching | C++ | 2026-12-03 | [Solution](CSES/1163%20-%20Traffic%20Lights) |
 | 27 | **Codeforces** | [1108B - Divisors of Two Integers](https://codeforces.com/problemset/problem/1108/B) | Div. 3 | C++ | 2026-09-29 | [Solution](Codeforces/Div.%203/1108B%20-%20Divisors%20of%20Two%20Integers) |
