@@ -29,25 +29,25 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **CSES** | [CSES-1667 - Message Route](https://cses.fi/problemset/task/1667) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1667%20-%20Message%20Route) |
-| 2 | **Codeforces** | [1474B - Different Divisors](https://codeforces.com/problemset/problem/1474/B) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/1474B%20-%20Different%20Divisors) |
-| 3 | **Toph** | [yet-another-simple-problem - Yet Another Simple Problem](https://toph.co/p/yet-another-simple-problem) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Yet%20Another%20Simple%20Problem) |
-| 4 | **CSES** | [CSES-1669 - Round Trip](https://cses.fi/problemset/task/1669) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1669%20-%20Round%20Trip) |
-| 5 | **Codeforces** | [2292A - Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | Div. 3 | C++ | 2026-11-29 | [Solution](Codeforces/Div.%203/2292A%20-%20Picnic%20for%20Two) |
-| 6 | **Toph** | [greed-island-easy-version - Greed Island (Easy)](https://toph.co/p/greed-island-easy-version) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Greed%20Island%20(Easy)) |
-| 7 | **Toph** | [weigh-too-much - Weigh Too Much?](https://toph.co/p/weigh-too-much) | Practice | C++ | 2026-09-25 | [Solution](Toph/Practice/Weigh%20Too%20Much) |
-| 8 | **Codeforces** | [2292B - Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B) | Div. 3 | C++ | 2026-11-29 | [Solution](Codeforces/Div.%203/2292B%20-%20Grapefruit%20Juice) |
-| 9 | **Toph** | [sonar-bangla-express - Sonar Bangla Express](https://toph.co/p/sonar-bangla-express) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Sonar%20Bangla%20Express) |
-| 10 | **Toph** | [the-legacy-continues - The Legacy Continues](https://toph.co/p/the-legacy-continues) | Practice | C++ | 2026-09-22 | [Solution](Toph/Practice/The%20Legacy%20Continues) |
-| 11 | **Codeforces** | [2292C - Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2292C%20-%20Finding%20Shapes%20in%20the%20Clouds) |
-| 12 | **Toph** | [coin-collection - Coin Collection](https://toph.co/p/coin-collection) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Coin%20Collection) |
-| 13 | **Toph** | [pabak-and-emon-s-mex-challenge - Pabak and Emon's MEX Challenge](https://toph.co/p/pabak-and-emon-s-mex-challenge) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Pabak%20and%20Emon's%20MEX%20Challenge) |
-| 14 | **Codeforces** | [2278A - Fraction and Six](https://codeforces.com/problemset/problem/2278/A) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2278A%20-%20Fraction%20and%20Six) |
-| 15 | **Toph** | [apu-bhai-the-great-conqueror - Apu Bhai: The Great Conqueror](https://toph.co/p/apu-bhai-the-great-conqueror) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Apu%20Bhai%20The%20Great%20Conqueror) |
-| 16 | **Toph** | [another-easy-problem - Another Easy Problem](https://toph.co/p/another-easy-problem) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Another%20Easy%20Problem) |
-| 17 | **Codeforces** | [2278B - Stakes and Shapes](https://codeforces.com/problemset/problem/2278/B) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2278B%20-%20Stakes%20and%20Shapes) |
-| 18 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
-| 19 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
+| 1 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
+| 2 | **CSES** | [CSES-1667 - Message Route](https://cses.fi/problemset/task/1667) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1667%20-%20Message%20Route) |
+| 3 | **Codeforces** | [1474B - Different Divisors](https://codeforces.com/problemset/problem/1474/B) | Div. 2 | C++ | 2026-11-28 | [Solution](Codeforces/Div.%202/1474B%20-%20Different%20Divisors) |
+| 4 | **Toph** | [yet-another-simple-problem - Yet Another Simple Problem](https://toph.co/p/yet-another-simple-problem) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Yet%20Another%20Simple%20Problem) |
+| 5 | **CSES** | [CSES-1669 - Round Trip](https://cses.fi/problemset/task/1669) | Graph Algorithms | C++ | 2026-12-03 | [Solution](CSES/1669%20-%20Round%20Trip) |
+| 6 | **Codeforces** | [2292A - Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | Div. 3 | C++ | 2026-11-29 | [Solution](Codeforces/Div.%203/2292A%20-%20Picnic%20for%20Two) |
+| 7 | **Toph** | [greed-island-easy-version - Greed Island (Easy)](https://toph.co/p/greed-island-easy-version) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Greed%20Island%20(Easy)) |
+| 8 | **Toph** | [weigh-too-much - Weigh Too Much?](https://toph.co/p/weigh-too-much) | Practice | C++ | 2026-09-25 | [Solution](Toph/Practice/Weigh%20Too%20Much) |
+| 9 | **Codeforces** | [2292B - Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B) | Div. 3 | C++ | 2026-11-29 | [Solution](Codeforces/Div.%203/2292B%20-%20Grapefruit%20Juice) |
+| 10 | **Toph** | [sonar-bangla-express - Sonar Bangla Express](https://toph.co/p/sonar-bangla-express) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Sonar%20Bangla%20Express) |
+| 11 | **Toph** | [the-legacy-continues - The Legacy Continues](https://toph.co/p/the-legacy-continues) | Practice | C++ | 2026-09-22 | [Solution](Toph/Practice/The%20Legacy%20Continues) |
+| 12 | **Codeforces** | [2292C - Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2292C%20-%20Finding%20Shapes%20in%20the%20Clouds) |
+| 13 | **Toph** | [coin-collection - Coin Collection](https://toph.co/p/coin-collection) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Coin%20Collection) |
+| 14 | **Toph** | [pabak-and-emon-s-mex-challenge - Pabak and Emon's MEX Challenge](https://toph.co/p/pabak-and-emon-s-mex-challenge) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Pabak%20and%20Emon's%20MEX%20Challenge) |
+| 15 | **Codeforces** | [2278A - Fraction and Six](https://codeforces.com/problemset/problem/2278/A) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2278A%20-%20Fraction%20and%20Six) |
+| 16 | **Toph** | [apu-bhai-the-great-conqueror - Apu Bhai: The Great Conqueror](https://toph.co/p/apu-bhai-the-great-conqueror) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Apu%20Bhai%20The%20Great%20Conqueror) |
+| 17 | **Toph** | [another-easy-problem - Another Easy Problem](https://toph.co/p/another-easy-problem) | Practice | C++ | 2026-08-17 | [Solution](Toph/Practice/Another%20Easy%20Problem) |
+| 18 | **Codeforces** | [2278B - Stakes and Shapes](https://codeforces.com/problemset/problem/2278/B) | Div. 3 | C++ | 2026-11-30 | [Solution](Codeforces/Div.%203/2278B%20-%20Stakes%20and%20Shapes) |
+| 19 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
 | 20 | **Codeforces** | [2278C - Math and Physics](https://codeforces.com/problemset/problem/2278/C) | Div. 3 | C++ | 2026-12-01 | [Solution](Codeforces/Div.%203/2278C%20-%20Math%20and%20Physics) |
 | 21 | **Toph** | [we-win-it-together - Win It Together](https://toph.co/p/we-win-it-together) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Win%20It%20Together) |
 | 22 | **Codeforces** | [552B - Vanya and Books](https://codeforces.com/problemset/problem/552/B) | Div. 2 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%202/552B%20-%20Vanya%20and%20Books) |
