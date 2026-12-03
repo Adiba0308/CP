@@ -29,14 +29,14 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
-| 2 | **Toph** | [welcome - Welcome!](https://toph.co/p/welcome) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/Welcome!) |
-| 3 | **Toph** | [we-win-it-together - Win It Together](https://toph.co/p/we-win-it-together) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Win%20It%20Together) |
-| 4 | **Toph** | [wedding-shopping - Wedding Shopping](https://toph.co/p/wedding-shopping) | Practice | C++ | 2026-06-04 | [Solution](Toph/Practice/Wedding%20Shopping) |
-| 5 | **Toph** | [sum-xor - Sum = XOR](https://toph.co/p/sum-xor) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/Sum%20=%20XOR) |
-| 6 | **Toph** | [a-game-of-survival - A Game of Survival](https://toph.co/p/a-game-of-survival) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/A%20Game%20of%20Survival) |
-| 7 | **Toph** | [hasinar-shornomudra - Hasinar Shornomudra](https://toph.co/p/hasinar-shornomudra) | Practice | C++ | 2026-05-28 | [Solution](Toph/Practice/Hasinar%20Shornomudra) |
-| 8 | **Toph** | [the-salami-problem - The Salami Problem](https://toph.co/p/the-salami-problem) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/The%20Salami%20Problem) |
+| 1 | **Toph** | [the-salami-problem - The Salami Problem](https://toph.co/p/the-salami-problem) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/The%20Salami%20Problem) |
+| 2 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
+| 3 | **Toph** | [welcome - Welcome!](https://toph.co/p/welcome) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/Welcome!) |
+| 4 | **Toph** | [we-win-it-together - Win It Together](https://toph.co/p/we-win-it-together) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Win%20It%20Together) |
+| 5 | **Toph** | [wedding-shopping - Wedding Shopping](https://toph.co/p/wedding-shopping) | Practice | C++ | 2026-06-04 | [Solution](Toph/Practice/Wedding%20Shopping) |
+| 6 | **Toph** | [sum-xor - Sum = XOR](https://toph.co/p/sum-xor) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/Sum%20=%20XOR) |
+| 7 | **Toph** | [a-game-of-survival - A Game of Survival](https://toph.co/p/a-game-of-survival) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/A%20Game%20of%20Survival) |
+| 8 | **Toph** | [hasinar-shornomudra - Hasinar Shornomudra](https://toph.co/p/hasinar-shornomudra) | Practice | C++ | 2026-05-28 | [Solution](Toph/Practice/Hasinar%20Shornomudra) |
 | 9 | **Codeforces** | [105723B - The Absolute MEX Challenge](https://codeforces.com/problemset/problem/105723/B) | Others | C++ | 2026-12-03 | [Solution](Codeforces/Others/105723B%20-%20The%20Absolute%20MEX%20Challenge/105723B%20-%20The%20Absolute%20MEX%20Challenge.cpp) |
 | 10 | **Codeforces** | [105723E - Aloy and the Forbidden Code](https://codeforces.com/problemset/problem/105723/E) | Others | C++ | 2026-12-03 | [Solution](Codeforces/Others/105723E%20-%20Aloy%20and%20the%20Forbidden%20Code/105723E%20-%20Aloy%20and%20the%20Forbidden%20Code.cpp) |
 | 11 | **Codeforces** | [105723I - The Art of Rearrangement](https://codeforces.com/problemset/problem/105723/I) | Others | C++ | 2026-12-03 | [Solution](Codeforces/Others/105723I%20-%20The%20Art%20of%20Rearrangement/105723I%20-%20The%20Art%20of%20Rearrangement.cpp) |
