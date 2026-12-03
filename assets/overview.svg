@@ -97,18 +97,18 @@
     <g transform="translate(0, 10)">
       <rect width="920" height="10" rx="5" fill="#161b22" />
       <g clip-path="url(#cf-bar-clip)">
-        <rect x="0" y="0" width="55" height="10" fill="#ef4444" /><rect x="55" y="0" width="414" height="10" fill="#3b82f6" /><rect x="469" y="0" width="205" height="10" fill="#10b981" /><rect x="674" y="0" width="164" height="10" fill="#f59e0b" /><rect x="838" y="0" width="82" height="10" fill="#8b5cf6" />
+        <rect x="0" y="0" width="50" height="10" fill="#ef4444" /><rect x="50" y="0" width="410" height="10" fill="#3b82f6" /><rect x="460" y="0" width="205" height="10" fill="#10b981" /><rect x="665" y="0" width="164" height="10" fill="#f59e0b" /><rect x="829" y="0" width="91" height="10" fill="#8b5cf6" />
       </g>
     </g>
     <g transform="translate(0, 34)">
       
       <g transform="translate(0, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#ef4444" />
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Div 1: <tspan font-weight="700" fill="#ffffff">12</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Div 1: <tspan font-weight="700" fill="#ffffff">11</tspan></text>
       </g>
       <g transform="translate(184, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#3b82f6" />
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Div 2: <tspan font-weight="700" fill="#ffffff">91</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Div 2: <tspan font-weight="700" fill="#ffffff">90</tspan></text>
       </g>
       <g transform="translate(368, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#10b981" />
@@ -120,7 +120,7 @@
       </g>
       <g transform="translate(736, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#8b5cf6" />
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Others: <tspan font-weight="700" fill="#ffffff">18</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Others: <tspan font-weight="700" fill="#ffffff">20</tspan></text>
       </g>
     </g>
   </g>
