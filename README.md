@@ -29,23 +29,23 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
-| 2 | **Codeforces** | [2278C - Math and Physics](https://codeforces.com/problemset/problem/2278/C) | Div. 3 | C++ | 2026-12-01 | [Solution](Codeforces/Div.%203/2278C%20-%20Math%20and%20Physics) |
-| 3 | **Toph** | [we-win-it-together - Win It Together](https://toph.co/p/we-win-it-together) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Win%20It%20Together) |
-| 4 | **Toph** | [yet-another-simple-problem - Yet Another Simple Problem](https://toph.co/p/yet-another-simple-problem) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Yet%20Another%20Simple%20Problem) |
-| 5 | **Codeforces** | [552B - Vanya and Books](https://codeforces.com/problemset/problem/552/B) | Div. 2 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%202/552B%20-%20Vanya%20and%20Books) |
-| 6 | **Toph** | [wedding-shopping - Wedding Shopping](https://toph.co/p/wedding-shopping) | Practice | C++ | 2026-06-04 | [Solution](Toph/Practice/Wedding%20Shopping) |
-| 7 | **Toph** | [greed-island-easy-version - Greed Island (Easy)](https://toph.co/p/greed-island-easy-version) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Greed%20Island%20(Easy)) |
-| 8 | **Codeforces** | [2290A - Three Piles](https://codeforces.com/problemset/problem/2290/A) | Div. 4 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%204/2290A%20-%20Three%20Piles) |
-| 9 | **Toph** | [sum-xor - Sum = XOR](https://toph.co/p/sum-xor) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/Sum%20=%20XOR) |
-| 10 | **Toph** | [sonar-bangla-express - Sonar Bangla Express](https://toph.co/p/sonar-bangla-express) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Sonar%20Bangla%20Express) |
-| 11 | **Codeforces** | [2290B - Stubborn Pen](https://codeforces.com/problemset/problem/2290/B) | Div. 4 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%204/2290B%20-%20Stubborn%20Pen) |
-| 12 | **Toph** | [a-game-of-survival - A Game of Survival](https://toph.co/p/a-game-of-survival) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/A%20Game%20of%20Survival) |
-| 13 | **Toph** | [coin-collection - Coin Collection](https://toph.co/p/coin-collection) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Coin%20Collection) |
-| 14 | **Toph** | [hasinar-shornomudra - Hasinar Shornomudra](https://toph.co/p/hasinar-shornomudra) | Practice | C++ | 2026-05-28 | [Solution](Toph/Practice/Hasinar%20Shornomudra) |
-| 15 | **Toph** | [apu-bhai-the-great-conqueror - Apu Bhai: The Great Conqueror](https://toph.co/p/apu-bhai-the-great-conqueror) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Apu%20Bhai%20The%20Great%20Conqueror) |
-| 16 | **Toph** | [the-salami-problem - The Salami Problem](https://toph.co/p/the-salami-problem) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/The%20Salami%20Problem) |
-| 17 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
+| 1 | **Toph** | [ice-cream-giveaway - Ice Cream Giveaway](https://toph.co/p/ice-cream-giveaway) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Ice%20Cream%20Giveaway) |
+| 2 | **Toph** | [max-gcd-pair - Max GCD Pair](https://toph.co/p/max-gcd-pair) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Max%20GCD%20Pair) |
+| 3 | **Codeforces** | [2278C - Math and Physics](https://codeforces.com/problemset/problem/2278/C) | Div. 3 | C++ | 2026-12-01 | [Solution](Codeforces/Div.%203/2278C%20-%20Math%20and%20Physics) |
+| 4 | **Toph** | [we-win-it-together - Win It Together](https://toph.co/p/we-win-it-together) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Win%20It%20Together) |
+| 5 | **Toph** | [yet-another-simple-problem - Yet Another Simple Problem](https://toph.co/p/yet-another-simple-problem) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Yet%20Another%20Simple%20Problem) |
+| 6 | **Codeforces** | [552B - Vanya and Books](https://codeforces.com/problemset/problem/552/B) | Div. 2 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%202/552B%20-%20Vanya%20and%20Books) |
+| 7 | **Toph** | [wedding-shopping - Wedding Shopping](https://toph.co/p/wedding-shopping) | Practice | C++ | 2026-06-04 | [Solution](Toph/Practice/Wedding%20Shopping) |
+| 8 | **Toph** | [greed-island-easy-version - Greed Island (Easy)](https://toph.co/p/greed-island-easy-version) | Practice | C++ | 2026-06-06 | [Solution](Toph/Practice/Greed%20Island%20(Easy)) |
+| 9 | **Codeforces** | [2290A - Three Piles](https://codeforces.com/problemset/problem/2290/A) | Div. 4 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%204/2290A%20-%20Three%20Piles) |
+| 10 | **Toph** | [sum-xor - Sum = XOR](https://toph.co/p/sum-xor) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/Sum%20=%20XOR) |
+| 11 | **Toph** | [sonar-bangla-express - Sonar Bangla Express](https://toph.co/p/sonar-bangla-express) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Sonar%20Bangla%20Express) |
+| 12 | **Codeforces** | [2290B - Stubborn Pen](https://codeforces.com/problemset/problem/2290/B) | Div. 4 | C++ | 2026-12-02 | [Solution](Codeforces/Div.%204/2290B%20-%20Stubborn%20Pen) |
+| 13 | **Toph** | [a-game-of-survival - A Game of Survival](https://toph.co/p/a-game-of-survival) | Practice | C++ | 2026-06-03 | [Solution](Toph/Practice/A%20Game%20of%20Survival) |
+| 14 | **Toph** | [coin-collection - Coin Collection](https://toph.co/p/coin-collection) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Coin%20Collection) |
+| 15 | **Toph** | [hasinar-shornomudra - Hasinar Shornomudra](https://toph.co/p/hasinar-shornomudra) | Practice | C++ | 2026-05-28 | [Solution](Toph/Practice/Hasinar%20Shornomudra) |
+| 16 | **Toph** | [apu-bhai-the-great-conqueror - Apu Bhai: The Great Conqueror](https://toph.co/p/apu-bhai-the-great-conqueror) | Practice | C++ | 2026-06-05 | [Solution](Toph/Practice/Apu%20Bhai%20The%20Great%20Conqueror) |
+| 17 | **Toph** | [the-salami-problem - The Salami Problem](https://toph.co/p/the-salami-problem) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/The%20Salami%20Problem) |
 | 18 | **Toph** | [welcome - Welcome!](https://toph.co/p/welcome) | Practice | C++ | 2026-03-23 | [Solution](Toph/Practice/Welcome!) |
 | 19 | **Codeforces** | [105723B - The Absolute MEX Challenge](https://codeforces.com/problemset/problem/105723/B) | Others | C++ | 2026-12-03 | [Solution](Codeforces/Others/105723B%20-%20The%20Absolute%20MEX%20Challenge/105723B%20-%20The%20Absolute%20MEX%20Challenge.cpp) |
 | 20 | **Codeforces** | [105723E - Aloy and the Forbidden Code](https://codeforces.com/problemset/problem/105723/E) | Others | C++ | 2026-12-03 | [Solution](Codeforces/Others/105723E%20-%20Aloy%20and%20the%20Forbidden%20Code/105723E%20-%20Aloy%20and%20the%20Forbidden%20Code.cpp) |
